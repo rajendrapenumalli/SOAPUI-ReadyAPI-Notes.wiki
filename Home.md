@@ -154,6 +154,11 @@
 * Data Sinks
 * Script as Property
 
+### Test Project Types
+* Regression
+* Smoke or Sanity or TestHarness
+* End2End Integration
+
 ### References
 * https://www.soapui.org/
 * https://www.soapui.org/soapui-projects/soapui-projects.html
