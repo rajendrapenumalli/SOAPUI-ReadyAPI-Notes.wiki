@@ -103,6 +103,19 @@
 
 ### SoapUI API 
 * testRunner
+  * Getting Property via Script
+    * Property @ Project Level 
+    * Property @ Test Suite Level 
+    * Property @ Test Case Level 
+  * Setting Property via Script
+    * Property @ Project Level 
+    * Property @ Test Suite Level 
+    * Property @ Test Case Level 
+  * Setting Response via Script and Parse it
+  * Setting Response via Script and Parse it and extract value and use it for asserting
+  * Creating Unique String Using:
+    * Random String Generator
+    * String Prefix+Date String
  
 
 ### References
