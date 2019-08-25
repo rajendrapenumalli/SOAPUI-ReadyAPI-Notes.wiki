@@ -93,6 +93,7 @@
   * Response Code  
     * For checking existence
     * For Not checking existence
+  * With Regex Pattrens  
 
 ### Executing SoapUI API Automation From
 * UI
