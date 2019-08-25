@@ -53,10 +53,16 @@
 * Looping a step for a set of  values(properties) @ Project,Test Suite,Test Case
 * Using Previous Step result in next step
 
+### Executing SoapUI API Automation From
+* UI
+* CLI
+
 ### SoapUI API Reporting Options
 * Need For this 
 * UI Options
 * CLI Options
+
+
 
 ### SoapUI API -ANT Integration
 * Need For this 
