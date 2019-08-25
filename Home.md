@@ -71,6 +71,10 @@
     * Set-Cookie
     * Cookie
     * Content-Type
+      * XML
+      * JSON
+      * txt
+      * multipart
   * Response Headers
     * Content-Type
 * Http Response Body
