@@ -73,6 +73,8 @@
 * Http Response Body
 * Http URL, URI
 * Http Methods
+  * Non-Idempotent Methods
+  * Idempotent Methods
 * Http Status codes
 * CRUD Operations vs DB Select ,Insert,Update and Delete
 
