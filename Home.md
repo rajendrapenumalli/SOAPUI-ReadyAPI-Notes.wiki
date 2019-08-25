@@ -110,12 +110,18 @@
   * Setting Property via Script
     * Property @ Project Level 
     * Property @ Test Suite Level 
-    * Property @ Test Case Level 
-  * Setting Response via Script and Parse it
+    * Property @ Test Case Level
+  * Parameterize Request URL 
+  * Parameterize Request Headers 
+  * Parameterize Request Body 
+  * Getting Response Data via Script and Parse it
+    * via Groovy Slurper
   * Setting Response via Script and Parse it and extract value and use it for asserting
   * Creating Unique String Using:
     * Random String Generator
     * String Prefix+Date String
- 
+   * Setting Response via Script and Parse it and extract value and use it for asserting
+  * Creating Unique Strings, File Names.
+
 
 ### References
