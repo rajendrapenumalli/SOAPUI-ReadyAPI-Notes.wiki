@@ -148,7 +148,11 @@
 * Test Coverage
 * Dynamically Load Properties Based On Environment (or property name passed from CLI)
 
-
+### Other Important Things
+* Test Design
+* Data Driven Test
+* Data Sinks
+* Script as Property
 
 ### References
 * https://www.soapui.org/
