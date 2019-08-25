@@ -153,6 +153,7 @@
   * For Data Loading
 * Test Coverage
 * Dynamically Load Properties Based On Environment (or property name passed from CLI)
+* Optimizing Test Scirpts and Test Data Loading for Tooling Compatibility and Consistency 
 
 ### Other Important Things
 * Test Design
