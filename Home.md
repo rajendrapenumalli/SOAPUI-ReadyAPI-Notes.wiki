@@ -32,9 +32,13 @@
 * Building From Scratch Using empty project
   * Using Rest Request
   * Using Http Request
-* Building From WSDL File
-* Building From WADL File
 * Importing From a existing file
+#### SOAP Project
+* Building From WSDL File
+#### REST Project
+* Building From WADL File
+* Building From Swagger Document
+
 
 ### Minimum Groovy Scripting Knowledge required
 * Groovy Data Types
