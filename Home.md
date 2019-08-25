@@ -153,6 +153,7 @@
 * Data Driven Test
 * Data Sinks
 * Script as Property
+* Composite Project Type
 
 ### Test Project Types
 * Regression
