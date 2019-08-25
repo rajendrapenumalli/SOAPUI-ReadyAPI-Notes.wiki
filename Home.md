@@ -102,6 +102,7 @@
 * Need For this 
 
 ### SoapUI API 
+* Debug Options
 * testRunner
   * Getting Property via Script
     * Property @ Project Level 
@@ -122,6 +123,14 @@
     * String Prefix+Date String
    * Setting Response via Script and Parse it and extract value and use it for asserting
   * Creating Unique Strings, File Names.
+
+
+### Best Practices
+* Coding Standards
+* Reusable Script Libraries
+  * For Data Loading
+* Test Coevrage
+
 
 
 ### References
