@@ -85,7 +85,14 @@
 * Http Status codes
 * CRUD Operations vs DB Select ,Insert,Update and Delete
 
- 
+### SoapUI Assertions
+* Response assertions
+  * Response Content
+    * For checking existence
+    * For Not checking existence
+  * Response Code  
+    * For checking existence
+    * For Not checking existence
 
 ### Executing SoapUI API Automation From
 * UI
