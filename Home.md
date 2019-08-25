@@ -129,7 +129,7 @@
 * Coding Standards
 * Reusable Script Libraries
   * For Data Loading
-* Test Coevrage
+* Test Coverage
 
 
 
