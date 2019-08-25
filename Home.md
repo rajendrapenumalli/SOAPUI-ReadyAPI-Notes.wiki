@@ -140,6 +140,8 @@
     * Crafting POST Request Via Groovy
     * Crafting UPDATE Request Via Groovy
     * Creating DELETE Request Via Groovy
+* Triggering the Soap Requests through Groovy code 
+* Data Generation
 
 ### Best Practices
 * Coding Standards
