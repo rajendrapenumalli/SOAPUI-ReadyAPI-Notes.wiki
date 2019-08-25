@@ -123,8 +123,11 @@
     * String Prefix+Date String
    * Setting Response via Script and Parse it and extract value and use it for asserting
   * Creating Unique Strings, File Names.
-  * Going Completely Groovy
-
+* Going Completely Groovy
+    * Crafting GET Request Via Groovy
+    * Crafting POST Request Via Groovy
+    * Crafting UPDATE Request Via Groovy
+    * Creating DELETE Request Via Groovy
 
 ### Best Practices
 * Coding Standards
