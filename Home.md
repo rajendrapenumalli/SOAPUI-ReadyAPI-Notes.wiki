@@ -48,5 +48,17 @@
 * Closures
 
 ### SoapUI API Automation Script 
+* Natural script execution flow
+* Running a Step ,Getting Response and Extracting the Values,Using them to chain requests to achieve a flow
+* Looping a step for a set of  values(properties) @ Project,Test Suite,Test Case
+* Using Previous Step result in next step
+
+### SoapUI API Reporting Options
+* Need For this 
+* UI Options
+* CLI Options
+
+### SoapUI API -ANT Integration
+* Need For this 
 
 
