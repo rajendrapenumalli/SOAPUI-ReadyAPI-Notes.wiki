@@ -52,6 +52,31 @@
 * Running a Step ,Getting Response and Extracting the Values,Using them to chain requests to achieve a flow
 * Looping a step for a set of  values(properties) @ Project,Test Suite,Test Case
 * Using Previous Step result in next step
+### SOAPUI Internal Config Tweaks
+* SOAPUI Config File
+* SOAPUI Config Heap Settings Changing
+
+
+### RestFul API Fundamentals
+* Introduction
+* Rest Resource
+* Rest Request /HTTP Request
+  * Request Format
+  * Response Format
+* Http Headers
+  * Request Headers
+    * Set-Cookie
+    * Cookie
+    * Content-Type
+  * Response Headers
+    * Content-Type
+* Http Response Body
+* Http URL, URI
+* Http Methods
+* Http Status codes
+* CRUD Operations vs DB Select ,Insert,Update and Delete
+
+ 
 
 ### Executing SoapUI API Automation From
 * UI
