@@ -160,6 +160,8 @@
 * Smoke or Sanity or TestHarness
 * End2End Integration
 
+### Mocking Options
+
 ### References
 * https://www.soapui.org/
 * https://www.soapui.org/soapui-projects/soapui-projects.html
