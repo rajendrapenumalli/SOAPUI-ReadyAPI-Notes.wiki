@@ -9,6 +9,9 @@
 * License Types and License Management
   * Do and Don't s
 * Understanding tool UI options and configurations
+* Environments (Only available in Pro) 
+* Events (Only available in Pro)
+* Problems in Pro Version 
 
 ### SoapUI Project Management
 * Workspace
