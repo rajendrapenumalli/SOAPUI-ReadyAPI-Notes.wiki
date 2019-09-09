@@ -181,5 +181,5 @@
 http://dl.eviware.com/ready-api/readyapi.htm#_ga=2.66966318.1674426005.1566699989-640310380.1566573205
 
 ### Sample Applications
+* https://reqres.in/api/users?page=2
 * https://petstore.swagger.io/
-
