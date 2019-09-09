@@ -177,3 +177,7 @@
 * https://support.smartbear.com/product-list/
 * For to Download Any version: 
 http://dl.eviware.com/ready-api/readyapi.htm#_ga=2.66966318.1674426005.1566699989-640310380.1566573205
+
+### Sample Applications
+* https://petstore.swagger.io/
+
