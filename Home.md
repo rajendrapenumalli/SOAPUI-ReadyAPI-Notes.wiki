@@ -7,7 +7,7 @@
 * Prerequisites  
 * Install SoapUI Pro
 * License Types and License Management
-  * Do and Don't s
+  * Do and Don'ts
 * Understanding tool UI options and configurations
 * Environments (Only available in Pro) 
 * Events (Only available in Pro)
